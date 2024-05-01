@@ -50,6 +50,7 @@ gitignore_global.txt
 .zshrc
 .p10k.zsh
 .figlet/rectangle.flf
+.npmrc
 "
 
 
