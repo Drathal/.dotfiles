@@ -3,8 +3,8 @@
 ## Todo
 
 - windows: enable dark mode
-- install nerdfont
-- install dank font
+- install nerdfont (MesloLGM NF)
+- install dank mono font
 - install eurKey Keybaord layout
 - create ssh key
 - VSCODE: enable sync settings
@@ -76,7 +76,7 @@
 - prettier
 - editorconfig
 - reload
-- svg
+- jock.svg
 - tailwind css intellisense
 - tailwind fold
 - version lens

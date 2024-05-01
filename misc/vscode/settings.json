@@ -1,0 +1,170 @@
+{
+  "editor.formatOnPaste": true,
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "git.suggestSmartCommit": false,
+  "editor.fontFamily": "'Dank Mono',monospace",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 14,
+  "editor.lineHeight": 1.24,
+  "editor.fontWeight": "400",
+  "editor.formatOnSave": true,
+  "editor.formatOnType": false,
+  "editor.minimap.enabled": false,
+  "editor.tabSize": 2,
+  "editor.wordWrap": "off",
+  "editor.inlayHints.enabled": "off",
+  "editor.guides.indentation": false,
+  "editor.guides.bracketPairs": false,
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": [
+          "meta.import keyword.control.import",
+          "meta.import punctuation.definition.block",
+          "meta.import keyword.control"
+        ],
+        "settings": {
+          "foreground": "#666"
+        }
+      },
+      {
+        "scope": [
+          "meta.import string.quoted.single",
+          "meta.import variable.other.readwrite"
+        ],
+        "settings": {
+          "foreground": "#aaa"
+        }
+      },
+      {
+        "scope": [
+          "entity.name.type",
+          "support.type.primitive"
+        ],
+        "settings": {
+          "foreground": "#0095A2"
+        }
+      },
+      {
+        "scope": [
+          "variable.other.object"
+        ],
+        "settings": {
+          "foreground": "#FFF490"
+        }
+      }
+    ]
+  },
+  "files.autoSave": "onFocusChange",
+  "files.insertFinalNewline": true,
+  "files.exclude": {
+    "**/node_modules": false,
+    "**/.vercel": false,
+    ".vscode": false,
+    "**/.svelte-kit": false,
+    "**/dist": false,
+    "**/vite.config.js.time*": false,
+    "**/projects": false,
+    ".godot": false,
+    "**/*.tscn": false,
+    "**/*.tres": false
+  },
+  "terminal.integrated.fontFamily": "'MesloLGM NF', Consolas, 'Courier New', monospace",
+  "terminal.integrated.fontSize": 12,
+  "prettier.documentSelectors": [
+    "**/*.astro"
+  ],
+  "[astro]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[markdown]": {
+    "editor.wordWrap": "on"
+  },
+  "[svg]": {
+    "editor.defaultFormatter": "jock.svg"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "diffEditor.wordWrap": "off",
+  "workbench.colorTheme": "Monokai Pro",
+  "workbench.iconTheme": "Monokai Pro Icons",
+  "workbench.colorCustomizations": {
+    "editor.background": "#101010",
+    "editorGutter.background": "#141414",
+    "editor.lineHighlightBackground": "#1073cf2d",
+    "editor.lineHighlightBorder": "#9fced11f",
+    "editor.selectionBackground": "#1073cf52",
+    "tab.activeBackground": "#181818",
+    "terminal.background": "#181818",
+    "terminal.foreground": "#b1b1b1",
+    "terminalCursor.background": "#ff0002",
+    "terminalCursor.foreground": "#ffb1b1",
+    "terminal.ansiBlack": "#080200",
+    "terminal.ansiBlue": "#016fd2",
+    "terminal.ansiBrightBlack": "#6f6f6f",
+    "terminal.ansiBrightBlue": "#1b7478",
+    "terminal.ansiBrightCyan": "#046481",
+    "terminal.ansiBrightGreen": "#17721c",
+    "terminal.ansiBrightMagenta": "#a6109a",
+    "terminal.ansiBrightRed": "#cb0000",
+    "terminal.ansiBrightWhite": "#f9f9f9",
+    "terminal.ansiBrightYellow": "#b0a612",
+    "terminal.ansiCyan": "#0096c7",
+    "terminal.ansiGreen": "#019758",
+    "terminal.ansiMagenta": "#b044ff",
+    "terminal.ansiRed": "#e44429",
+    "terminal.ansiWhite": "#b4b1b1",
+    "terminal.ansiYellow": "#e1a700"
+  },
+  "blockman.n04Sub05MinDistanceBetweenRightSideEdges": 4,
+  "blockman.n04Sub06AdditionalPaddingRight": 4,
+  "blockman.n21BorderRadius": 3,
+  "blockman.n23AnalyzeSquareBrackets": true,
+  "blockman.n26AnalyzeIndentDedentTokens": false,
+  "blockman.n28TimeToWaitBeforeRerenderAfterLastChangeEvent": 0.05,
+  "blockman.n32BlackListOfFileFormats": "plaintext, markdown, lua",
+  "window.zoomLevel": 1,
+  "css.format.enable": false,
+  "css.lint.unknownAtRules": "ignore",
+  "versionlens.suggestions.indicators": {
+    "Directory": "📁 ",
+    "Error": "🔴",
+    "Latest": "🟢",
+    "NoMatch": "⚪",
+    "Match": "🟡",
+    "Updateable": "↑ "
+  },
+  "blockman.n04ColorComboPreset": "Classic Dark 1 (Super gradients)",
+  "blockman.n34A02BorderThicknessOfFocusedBlock": 1,
+  "blockman.n34A01BorderThicknessOfNonFocusedBlock": 2,
+  "blockman.n04Sub04RightSideBaseOfBlocks": "Rightmost Edge Of File Content",
+  "blockman.n30TimeToWaitBeforeRerenderAfterLastScrollEvent": 0.05,
+  "blockman.n31RenderIncrementBeforeAndAfterVisibleRange": 50,
+  "blockman.n03MaxDepth": 20,
+  "blockman.n18CustomColorOfFocusedBlockBorder": "#000000dd",
+  "blockman.n19CustomColorOfBlockBorder": "#00000044",
+  "blockman.n20CustomColorOfDepth0Border": "#00000000",
+  "workbench.activityBar.location": "top",
+  "tailwind-fold.unfoldIfLineSelected": true,
+  "tailwind-fold.foldStyle": "QUOTES",
+}
