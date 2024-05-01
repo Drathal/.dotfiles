@@ -48,6 +48,7 @@ _files_to_symlink="
 .gitconfig
 gitignore_global.txt
 .zshrc
+.p10k.zsh
 .figlet/rectangle.flf
 "
 
