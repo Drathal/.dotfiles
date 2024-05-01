@@ -166,5 +166,5 @@
   "blockman.n20CustomColorOfDepth0Border": "#00000000",
   "workbench.activityBar.location": "top",
   "tailwind-fold.unfoldIfLineSelected": true,
-  "tailwind-fold.foldStyle": "QUOTES",
+  "tailwind-fold.foldStyle": "QUOTES"
 }
