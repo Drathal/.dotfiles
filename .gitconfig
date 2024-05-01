@@ -1,7 +1,0 @@
-[user]
-	name = Markus Dethlefsen
-	email = git@markus-dethlefsen.de
-[core]
-	autocrlf = false
-	excludesfile = ~/gitignore_global.txt
-	eol = lf

@@ -12,6 +12,7 @@
 
 ## Web
 
+- nerdfont (https://github.com/ryanoasis/nerd-fonts)
 - eurKey (https://eurkey.steffen.bruentjen.eu)
 - obsidian (https://obsidian.md/)
 - krita (https://krita.org/)
@@ -48,14 +49,22 @@
 
 ## WSL / bash
 
+- wget
+- curl
 - git
 - nvm
 - bun
 - zsh
+- tmux
+- fzf
+- figlet
 - oh-my-zsh
 - powerlevel10k
-- tmux
-- figlet
+
+## install dotfiles
+
+- $ git clone --recursive git@github.com:drathal/.dotfiles.git ~/.dotfiles
+- $ bash ~/.dotfiles/install.sh
 
 ## VSCODE Extensions
 

@@ -1,0 +1,24 @@
+[user]
+	name = Markus Dethlefsen
+	email = git@markus-dethlefsen.de
+[core]
+	autocrlf = false
+	excludesfile = ~/gitignore_global.txt
+	eol = lf
+[init]
+	defaultBranch = main
+[advice]
+    statusHints = false
+    detachedHead = false
+    waitingForEditor = false
+    addEmptyPathspec = false
+[branch]
+    autosetupmerge = true
+[pull]
+    rebase = true
+[push]
+    default = current
+[status]
+    showUntrackedFiles = all
+[url "ssh://git@github.com/"]
+    insteadOf = https://github.com/

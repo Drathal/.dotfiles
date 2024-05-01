@@ -10,8 +10,9 @@ _colors_cyan=$(tput setaf 6)
 _colors_reset=$(tput sgr0)
 
 # Get the dotfiles dir in case it's named something else.
-_script_dir="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )";
-_dotfiles_dir="${_script_dir%/*}"
+_script_dir="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )/";
+_dotfiles_dir="${_script_dir%/*}/configs"
+
 
 # Confirm the path.
 echo ""
@@ -45,5 +46,35 @@ echo ""
 
 _files_to_symlink="
 .gitconfig
-.npmrc
-.zshrc"
+gitignore_global.txt
+.zshrc
+"
+
+
+# Symlink them up
+for f in $_files_to_symlink; do
+	echo "${_colors_cyan}${_dotfiles_dir}/${f}${_colors_reset} ${_colors_bold}→${_colors_reset} ${_colors_cyan}$HOME/${f}${_colors_reset}"
+
+if [[ -L "$HOME/$f" ]]; then
+		# If it's already a symlink, skip it.
+		echo "${_dotfiles_dir}/$f is already symlinked, skipping..."
+	elif [[ ! -f "${_dotfiles_dir}/$f" && ! -d "${_dotfiles_dir}/$f" ]]; then
+		# Make sure the target file exists in the dotfiles before symlinking.
+		echo "Could not find ${_dotfiles_dir}/$f, skipping..."
+	else
+		# If the file already exists, back it up first.
+		if [[ -f "$HOME/$f" || -d "$HOME/$f" ]]; then
+			echo "$HOME/$f already exists, backing it up..."
+			mv "$HOME/$f" "$HOME/$f.bak"
+		fi
+
+		ln -nfsv "${_dotfiles_dir}/$f" "$HOME/$f" 1> /dev/null
+	fi
+
+done
+
+echo ""
+echo -e "${_colors_green}SetInstalling ZSH plugins${_colors_reset}..."
+echo ""
+git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting
+git clone git@github.com:mrjohannchang/zsh-interactive-cd.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-interactive-cd
