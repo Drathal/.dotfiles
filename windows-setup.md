@@ -52,6 +52,7 @@
 - wget
 - curl
 - git
+- gh
 - nvm
 - bun
 - zsh

@@ -75,6 +75,7 @@ if [[ -L "$HOME/$f" ]]; then
 
 done
 
+## TODO: test if the plugins are installed alreday
 echo ""
 echo -e "${_colors_green}SetInstalling ZSH plugins${_colors_reset}..."
 echo ""
