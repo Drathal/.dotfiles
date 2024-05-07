@@ -13,6 +13,7 @@
 ## Web
 
 - nerdfont (https://github.com/ryanoasis/nerd-fonts)
+- dank mono font (https://github.com/notshekhar/Dank-Mono-Font)
 - eurKey (https://eurkey.steffen.bruentjen.eu)
 - obsidian (https://obsidian.md/)
 - krita (https://krita.org/)
