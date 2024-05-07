@@ -80,3 +80,10 @@
 - tailwind css intellisense
 - tailwind fold
 - version lens
+
+## wsl cetificate setup
+
+```
+sudo apt-get update
+sudo apt-get install wget ca-certificates
+```
