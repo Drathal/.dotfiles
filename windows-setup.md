@@ -88,3 +88,9 @@
 sudo apt-get update
 sudo apt-get install wget ca-certificates
 ```
+
+## pnpm
+
+```
+corepack enable pnpm
+```
