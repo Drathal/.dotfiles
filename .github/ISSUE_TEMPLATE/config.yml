@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Diskussion / offene Frage
+    url: https://github.com/drathal/.dotfiles/discussions
+    about: Für offene Fragen ohne klares Bug-/Feature-Ziel bitte hier diskutieren.

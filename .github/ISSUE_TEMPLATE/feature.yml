@@ -1,0 +1,85 @@
+name: Feature / Config Request
+description: Vorschlag für eine neue Config, ein neues Tool oder eine Verbesserung.
+title: "[Feature] <kurze Beschreibung>"
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ```
+                  _____
+                 /     \
+                | () () |
+                 \  ^  /
+                  |||||
+                  |||||
+        ```
+        ### Issue-Konzept — bitte alle Pflichtfelder ausfüllen.
+        Feature-Requests ohne **Scope**, **Plattform**, **Use Case**,
+        **Lösungsvorschlag** und **Akzeptanzkriterium** werden ohne Diskussion
+        geschlossen. Der Totenkopf erinnert dich daran. Du wurdest gewarnt.
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Betroffene Config
+      description: Welcher Teil des Repos soll erweitert werden?
+      options:
+        - zsh / .zshrc
+        - powerlevel10k / .p10k.zsh
+        - git / .gitconfig
+        - install.sh
+        - VS Code settings
+        - Windows Terminal settings
+        - figlet font
+        - npm / .npmrc
+        - neue Config-Kategorie
+        - other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Zielplattform
+      multiple: true
+      options:
+        - Linux
+        - macOS
+        - Windows
+        - WSL
+        - alle
+    validations:
+      required: true
+
+  - type: textarea
+    id: usecase
+    attributes:
+      label: Use Case / Motivation
+      description: Welches Problem löst das Feature? Warum lohnt es sich?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Lösungsvorschlag
+      description: Konkreter Vorschlag, wie die Config / das Skript aussehen soll.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativen
+      description: Welche Alternativen wurden in Betracht gezogen?
+    validations:
+      required: false
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Akzeptanzkriterium
+      description: Was muss erfüllt sein, damit dieses Feature als fertig gilt?
+    validations:
+      required: true
