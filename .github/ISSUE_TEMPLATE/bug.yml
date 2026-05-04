@@ -1,0 +1,97 @@
+name: Bug Report
+description: Eine Config oder ein Skript funktioniert nicht wie erwartet.
+title: "[Bug] <kurze Beschreibung>"
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ```
+                  _____
+                 /     \
+                | () () |
+                 \  ^  /
+                  |||||
+                  |||||
+        ```
+        ### Issue-Konzept — bitte alle Pflichtfelder ausfüllen.
+        Issues ohne **Scope**, **Plattform**, **Reproduktion**, **Erwartet/Tatsächlich**
+        und **Akzeptanzkriterium** werden ohne Diskussion geschlossen. Der Totenkopf
+        erinnert dich daran. Du wurdest gewarnt.
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Betroffene Config
+      description: Welcher Teil des Repos ist betroffen?
+      options:
+        - zsh / .zshrc
+        - powerlevel10k / .p10k.zsh
+        - git / .gitconfig
+        - install.sh
+        - VS Code settings
+        - Windows Terminal settings
+        - figlet font
+        - npm / .npmrc
+        - other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Plattform
+      description: Auf welcher Plattform tritt das Problem auf? (Mehrfachauswahl möglich)
+      multiple: true
+      options:
+        - Linux
+        - macOS
+        - Windows
+        - WSL
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Tool-/OS-Version
+      description: Relevante Versionen (z.B. zsh 5.9, macOS 14.4, Debian 12).
+      placeholder: zsh 5.9, Debian 12
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Schritte zur Reproduktion
+      description: Genaue Schritte, mit denen der Fehler reproduziert werden kann.
+      placeholder: |
+        1. install.sh ausführen
+        2. neue Shell öffnen
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Erwartetes Verhalten
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Tatsächliches Verhalten
+      description: Inkl. relevanter Fehlermeldungen / Logs.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Akzeptanzkriterium
+      description: Was muss erfüllt sein, damit dieses Issue als gelöst gilt?
+      placeholder: Beim erneuten Ausführen von install.sh auf Debian 12 läuft … fehlerfrei durch.
+    validations:
+      required: true

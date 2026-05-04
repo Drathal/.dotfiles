@@ -1,0 +1,74 @@
+name: Frage / Klärung
+description: Frage zur Nutzung, Setup oder Verständnis einer Config.
+title: "[Question] <kurze Beschreibung>"
+labels: ["question", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ```
+                  _____
+                 /     \
+                | () () |
+                 \  ^  /
+                  |||||
+                  |||||
+        ```
+        ### Issue-Konzept — bitte alle Pflichtfelder ausfüllen.
+        Fragen ohne **Scope**, **Plattform**, **bisheriger Versuch** und
+        **erwarteter Output** werden ohne Diskussion geschlossen.
+        Für offene Diskussionen bitte den Discussions-Tab nutzen.
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Betroffene Config
+      options:
+        - zsh / .zshrc
+        - powerlevel10k / .p10k.zsh
+        - git / .gitconfig
+        - install.sh
+        - VS Code settings
+        - Windows Terminal settings
+        - figlet font
+        - npm / .npmrc
+        - allgemein
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Plattform
+      multiple: true
+      options:
+        - Linux
+        - macOS
+        - Windows
+        - WSL
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Frage
+      description: Klare, konkrete Frage in einem Satz.
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: Was wurde bereits versucht?
+      description: Schritte, Recherche, Workarounds.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Erwarteter Output / Ergebnis
+      description: Wie würde eine zufriedenstellende Antwort aussehen?
+    validations:
+      required: true
